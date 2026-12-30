@@ -1,0 +1,32 @@
+# R and RStudio session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+rsconnect/
+renv/library/
+renv/staging/
+.Rapp.history
+Rplots.pdf
+
+# Generated reports and caches
+/Report/*.html
+/Report/*_files/
+/Report/*_cache/
+*_knit.md
+*.utf8.md
+*.knit.md
+
+# Local media, private archives and credentials
+Author[Ii]mages/
+book_covers/
+*.zip
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
